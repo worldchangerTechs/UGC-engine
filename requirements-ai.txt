@@ -1,0 +1,3 @@
+# Optional local speech-to-text support for uploaded footage.
+# Install separately when word-timed Whisper transcription/subtitles are wanted.
+faster-whisper>=1.1,<2.0

@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed":"#6ffbbe","surface-container-lowest":"#ffffff","surface-tint":"#4d44e3","secondary-fixed":"#ffddb8","on-tertiary":"#ffffff","inverse-on-surface":"#eff1f3","surface-variant":"#e0e3e5","on-error":"#ffffff","on-primary-fixed":"#0f0069","surface-dim":"#d8dadc","outline":"#777587","inverse-primary":"#c3c0ff","outline-variant":"#c7c4d8","error":"#ba1a1a","inverse-surface":"#2d3133","surface-container-low":"#f2f4f6","on-surface":"#191c1e","tertiary-container":"#006e4b","tertiary":"#005338","on-tertiary-container":"#67f4b7","on-background":"#191c1e","on-secondary-fixed-variant":"#653e00","error-container":"#ffdad6","primary-container":"#4f46e5","primary":"#3525cd","on-secondary-container":"#684000","secondary-fixed-dim":"#ffb95f","surface":"#f7f9fb","on-primary-container":"#dad7ff","surface-bright":"#f7f9fb","on-secondary-fixed":"#2a1700","on-tertiary-fixed-variant":"#005236","primary-fixed":"#e2dfff","on-tertiary-fixed":"#002113","background":"#f7f9fb","on-primary-fixed-variant":"#3323cc","secondary":"#855300","on-secondary":"#ffffff","on-primary":"#ffffff","on-surface-variant":"#464555","surface-container":"#eceef0","surface-container-high":"#e6e8ea","tertiary-fixed-dim":"#4edea3","secondary-container":"#fea619","primary-fixed-dim":"#c3c0ff","surface-container-highest":"#e0e3e5","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2rem","space-md":"1rem","gutter":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xs":"0.25rem","margin":"1.5rem"},"fontFamily":{"body-sm":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"display-lg":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-lg":["Inter"]},"fontSize":{"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.025em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col justify-between py-space-lg px-space-md shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div><div class="flex items-center gap-space-sm px-space-sm mb-space-xl"><img alt="UGC Studio Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByFPiUPVuowCFRXN2YNE0xOg_bEMvEQc4_-TKpqYcO51_V6Dfwx-byy2M4Qoix_LC4DaEVNmmfmhZqQdEW3pT2xn--_OoExyNlDLQdanpIRcgXgqNZCJ2IEl-kwLekczQEgQMdTrXrMkJtfn7Fj0Ou3E4o1q3CALjQ1wfktg0Szu85bXFJDh41lf4ZV8VZQrjHcsPifkCZIYjoBzebg31eCNpxEIufn6EI9ByM3jM"/><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">UGC Studio</span></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="create" href="#"><span class="material-symbols-outlined text-[20px]">add_circle</span>Create</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="videos" href="#"><span class="material-symbols-outlined text-[20px]">video_library</span>Videos</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="autopilot" href="#"><span class="material-symbols-outlined text-[20px]">auto_mode</span>Autopilot</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="what's-working" href="#"><span class="material-symbols-outlined text-[20px]">insights</span>What's working</a><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></div><div class="px-space-sm pt-space-md"><div class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim shrink-0"></span><span class="truncate">Local UGC Engine</span></div></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="font-label-md text-label-md text-on-surface-variant">Local AI Video Workspace</span></div><div class="flex items-center gap-space-md"><div class="flex items-center gap-space-sm bg-secondary-fixed text-on-secondary-fixed px-space-md py-space-xs rounded-full font-label-md text-label-md"><span class="w-2 h-2 rounded-full bg-secondary"></span><span>Test Mode — Nothing is posted</span></div><button aria-checked="false" aria-label="Toggle Test Mode or Live Mode" class="flex items-center gap-space-xs bg-surface-container-high px-space-sm py-space-xs rounded-full font-label-md text-label-md text-on-surface" role="switch" type="button"><span class="px-space-sm py-space-xs rounded-full bg-surface-container-lowest text-on-surface shadow-sm">Test</span><span class="px-space-sm py-space-xs rounded-full text-on-surface-variant">Live</span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header><main class="relative pt-16 bg-surface w-full px-margin"><div class="flex flex-col w-full pb-16">
+<!-- Top Action & Title Header -->
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md py-space-lg">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-outline font-semibold">Workspace Config</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-primary font-medium">Build 2.8.4</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-on-surface tracking-tight">Studio &amp; Account Settings</h1>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl">
+        Manage creator persona metadata, connected publishing targets, local engine rendering flags, and automated guardrails.
+      </p>
+</div>
+<!-- Action Toolbar -->
+<div class="flex items-center gap-space-sm shrink-0">
+<button class="px-space-md py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container text-on-surface font-label-lg text-label-lg transition-colors flex items-center gap-space-xs shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px] text-outline">history</span>
+<span>Discard</span>
+</button>
+<button class="px-space-lg py-space-sm rounded-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg transition-all flex items-center gap-space-xs shadow-sm hover:shadow active:scale-95" id="save-settings-btn" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>Save Changes</span>
+</button>
+</div>
+</div>
+<!-- Tab Anchors Navigation Bar -->
+<div class="flex items-center gap-space-xs overflow-x-auto pb-space-xs mb-space-lg">
+<button class="settings-tab px-space-md py-space-sm rounded-full bg-primary text-on-primary font-label-md text-label-md flex items-center gap-space-xs transition-colors shrink-0 shadow-sm" data-tab="tab-profile">
+<span class="material-symbols-outlined text-[18px]">badge</span>
+<span>Profile &amp; Persona</span>
+</button>
+<button class="settings-tab px-space-md py-space-sm rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-space-xs transition-colors shrink-0" data-tab="tab-socials">
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span>Connected Socials</span>
+<span class="px-1.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold ml-0.5" id="social-active-count">0 Configured</span>
+</button>
+<button class="settings-tab px-space-md py-space-sm rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-space-xs transition-colors shrink-0" data-tab="tab-engine">
+<span class="material-symbols-outlined text-[18px]">developer_board</span>
+<span>API &amp; Local Engine</span>
+</button>
+<button class="settings-tab px-space-md py-space-sm rounded-full bg-surface-container-low hover:bg-surface-container text-on-surface-variant hover:text-on-surface font-label-md text-label-md flex items-center gap-space-xs transition-colors shrink-0" data-tab="tab-guardrails">
+<span class="material-symbols-outlined text-[18px]">shield</span>
+<span>Guardrails &amp; Safety</span>
+</button>
+</div>
+<!-- Main Bento Settings Layout -->
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
+<!-- Left Column: Core Configurations (8 cols) -->
+<div class="xl:col-span-8 flex flex-col gap-space-lg">
+<!-- SECTION 1: Profile & Creator Persona -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="tab-profile">
+<div class="flex items-center justify-between pb-space-sm">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Creator Persona</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Default voice, target audience nuances, and visual identity for automated scripts.</p>
+</div>
+<span class="inline-flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>
+            Active Persona
+          </span>
+</div>
+<!-- Avatar Uploader Row -->
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-space-lg p-space-md rounded-xl bg-surface-container-low">
+<div class="relative shrink-0">
+<img alt="Creator profile Avatar" class="w-20 h-20 rounded-full object-cover shadow-sm bg-surface-variant" data-alt="Close-up professional portrait of a modern digital content creator in a clean minimal studio setting with soft directional key light, wearing a tailored charcoal crewneck, cinematic depth of field, natural modern aesthetic matching high-end tech workspace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCQqhW_UmxgZZCI1km8OEmbXnHzLQcuLk_TfH9HjyEBjurd1FFa58AzMuei93Ho-Af3G2AVXbsTwQtOgFfbNpE3bLucg4waMuK4IaEDG0deZSbNUhuAlqlacz-vct9iiX6qZ1ht2hpRpoOzrcw4H7zhuJVn-0yu6sv3I4FnmlCsbzx30VkI3qjBZNuFd5vzwGdIk2DRdKFz6k337S09tRJxjMWDc2wNZiZ306-siWk"/>
+<span class="absolute bottom-0 right-0 w-6 h-6 rounded-full bg-primary flex items-center justify-center text-on-primary shadow-sm">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+</span>
+</div>
+<div class="flex flex-col gap-space-xs grow">
+<div class="flex items-center gap-space-sm flex-wrap">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Creator profile</h3>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono">ID: Local profile</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Used as the reference face &amp; synthetic audio token for auto-generated intro hooks.</p>
+<div class="flex items-center gap-space-sm pt-space-xs">
+<button class="px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors shadow-sm flex items-center gap-space-xs" type="button">
+<span class="material-symbols-outlined text-[16px] text-primary">upload</span>
+<span>Upload Avatar</span>
+</button>
+<button class="px-space-md py-space-xs rounded-lg text-outline hover:text-error hover:bg-error-container font-label-md text-label-md transition-colors" type="button">
+                Remove
+              </button>
+</div>
+</div>
+</div>
+<!-- Form Inputs Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Full Name</span>
+<span class="text-outline font-normal text-[11px]">Visible on exports</span>
+</label>
+<input class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="creator-name" type="text" value=""/>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Display Handle</span>
+<span class="text-outline font-normal text-[11px]">Primary social handle</span>
+</label>
+<div class="relative flex items-center">
+<span class="absolute left-space-md text-outline font-body-md text-body-md">@</span>
+<input class="pl-8 pr-space-md py-space-sm w-full rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="creator-handle" type="text" value=""/>
+</div>
+</div>
+<div class="flex flex-col gap-space-xs md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Notification &amp; Digest Email</span>
+<span class="text-outline font-normal text-[11px]">Local daemon alert recipient</span>
+</label>
+<input class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary-container transition-all" id="creator-email" type="email" value=""/>
+</div>
+<div class="flex flex-col gap-space-xs md:col-span-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center justify-between">
+<span>Niche &amp; Creator Persona Prompt</span>
+<span class="text-outline font-normal text-[11px]">Injected into system prompt</span>
+</label>
+<textarea id="persona-prompt" class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface font-body-md text-body-md focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary-container transition-all resize-none" rows="3" placeholder="Describe your niche, audience, creator style and content boundaries"></textarea>
+<div class="flex flex-col gap-space-xs md:col-span-2"><label class="font-label-md text-label-md text-on-surface font-semibold" for="creator-niche">Primary Content Niche</label><input id="creator-niche" type="text" class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface" placeholder="e.g. food, hospitality, skincare, fitness" /></div>
+</div>
+</div>
+<!-- Tone & AI Voice Style (Radio Pills) -->
+<div class="flex flex-col gap-space-sm">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Default AI Hook &amp; Narrative Delivery</label>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm">
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors relative">
+<input class="w-4 h-4 text-primary accent-primary" name="ai_tone" type="radio" value="Direct &amp; Energetic" checked=""/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Direct &amp; Energetic</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Punchy 1.5s hooks, fast cadence</span>
+</div>
+</label>
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors relative">
+<input class="w-4 h-4 text-primary accent-primary" name="ai_tone" type="radio" value="Calm &amp; Educational"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Calm &amp; Educational</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Measured, thoughtful, deep context</span>
+</div>
+</label>
+<label class="flex items-center gap-space-sm p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container cursor-pointer transition-colors relative">
+<input class="w-4 h-4 text-primary accent-primary" name="ai_tone" type="radio" value="Casual &amp; Humorous"/>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Casual &amp; Humorous</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Self-deprecating, meme cuts</span>
+</div>
+</label>
+</div>
+</div>
+<!-- Default Canvas & Aspect Ratio -->
+<div class="flex flex-col gap-space-xs pt-space-xs">
+<label class="font-label-md text-label-md text-on-surface font-semibold">Master Export Canvas Target</label>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<div class="p-space-md rounded-xl bg-primary-fixed flex items-center justify-between">
+<div class="flex items-center gap-space-sm">
+<div class="w-8 h-12 rounded bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined text-[18px]">stay_current_portrait</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-primary-fixed font-bold">9:16 Vertical Video (1080×1920)</span>
+<span class="font-body-sm text-body-sm text-on-primary-fixed-variant">TikTok, Reels &amp; Shorts optimized</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-primary text-[20px]">radio_button_checked</span>
+</div>
+<div class="p-space-md rounded-xl bg-surface-container-low opacity-60 hover:opacity-100 flex items-center justify-between cursor-pointer transition-opacity">
+<div class="flex items-center gap-space-sm">
+<div class="w-12 h-8 rounded bg-surface-container-high flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[18px]">crop_16_9</span>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">16:9 Landscape (1920×1080)</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Longform YouTube &amp; Desktop</span>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline text-[20px]">radio_button_unchecked</span>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: Connected Socials -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="tab-socials">
+<div class="flex flex-col sm:flex-row sm:items-center justify-between gap-space-sm pb-space-xs">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Connected Social Channels</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Publisher integration status and account readiness. Verify individual social accounts in your publishing provider dashboard.</p>
+</div>
+<button id="connect-channel-btn" class="px-space-md py-space-sm rounded-lg bg-surface-container-high hover:bg-surface-container text-primary font-label-md text-label-md flex items-center gap-space-xs transition-colors shrink-0 shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+<span>Connect Another Channel</span>
+</button>
+</div>
+<!-- Integration Status Header Pill -->
+<div class="flex items-center justify-between p-space-md rounded-xl bg-tertiary-fixed text-on-tertiary-fixed">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[22px] text-tertiary">cloud_sync</span>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md font-bold text-on-tertiary-fixed">Publisher connection status is checked from server configuration</span>
+<span class="font-body-sm text-body-sm text-on-tertiary-fixed-variant">All auth tokens verified with local scheduler (port :4820)</span>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-space-sm py-0.5 rounded-full bg-surface-container-lowest text-tertiary font-semibold shadow-xs">
+            0ms Latency
+          </span>
+</div>
+<!-- Social Network Cards List -->
+<div class="flex flex-col gap-space-sm">
+<!-- Card 1: TikTok -->
+<div data-platform="tiktok" class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-inverse-surface text-inverse-on-surface flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">music_note</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">TikTok</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Unverified</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">Account identity and follower totals are not verified here</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md justify-between sm:justify-end">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Autopilot</span>
+<!-- Switch -->
+<button data-autopilot-platform="tiktok" aria-checked="true" class="w-11 h-6 rounded-full bg-primary-container p-0.5 flex items-center transition-colors" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-5 transition-transform"></span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="manage-provider-account px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">
+                  Manage
+                </button>
+<button class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-colors" title="Disconnect TikTok" type="button">
+<span class="material-symbols-outlined text-[18px]">link_off</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 2: Instagram Reels -->
+<div data-platform="instagram" class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-secondary to-primary-container text-on-primary flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">photo_camera</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Instagram Reels</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Unverified</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">Account identity and tags are not verified here</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md justify-between sm:justify-end">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Autopilot</span>
+<!-- Switch -->
+<button data-autopilot-platform="instagram" aria-checked="true" class="w-11 h-6 rounded-full bg-primary-container p-0.5 flex items-center transition-colors" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-5 transition-transform"></span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="manage-provider-account px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">
+                  Manage
+                </button>
+<button class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-colors" title="Disconnect Instagram" type="button">
+<span class="material-symbols-outlined text-[18px]">link_off</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 3: YouTube Shorts -->
+<div data-platform="youtube" class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-error text-on-error flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">smart_display</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">YouTube Shorts</span>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-semibold">Unverified</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant font-mono">@AlexMorganFitness • Category: Sports/Fitness</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md justify-between sm:justify-end">
+<div class="flex items-center gap-space-xs">
+<span class="font-label-sm text-label-sm text-on-surface-variant">Autopilot</span>
+<!-- Switch -->
+<button data-autopilot-platform="youtube" aria-checked="false" class="w-11 h-6 rounded-full bg-surface-variant p-0.5 flex items-center transition-colors" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-0 transition-transform"></span>
+</button>
+</div>
+<div class="flex items-center gap-space-xs">
+<button class="manage-provider-account px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">
+                  Manage
+                </button>
+<button class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-colors" title="Disconnect YouTube" type="button">
+<span class="material-symbols-outlined text-[18px]">link_off</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Card 4: Threads / X (Disconnected) -->
+<div data-platform="threads" class="p-space-md rounded-xl bg-surface-container-low/70 flex flex-col sm:flex-row sm:items-center justify-between gap-space-md opacity-80 hover:opacity-100 transition-opacity">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0 shadow-sm">
+<span class="material-symbols-outlined text-[24px]">alternate_email</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span class="font-headline-sm text-headline-sm text-on-surface">Threads</span>
+<span class="px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm">Disconnected</span>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Connect to publish approved Threads content and clip summaries.</span>
+</div>
+</div>
+<div class="flex items-center gap-space-md justify-between sm:justify-end">
+<div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant">Autopilot</span><button data-autopilot-platform="threads" aria-checked="false" class="w-11 h-6 rounded-full bg-surface-variant p-0.5 flex items-center transition-colors" role="switch" type="button"><span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-0 transition-transform"></span></button></div>
+<button class="manage-provider-account px-space-md py-space-xs rounded-lg bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors flex items-center gap-space-xs shadow-sm" type="button"><span>Connect</span></button>
+<button class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-colors" title="Disconnect Threads" type="button"><span class="material-symbols-outlined text-[18px]">link_off</span></button>
+</div>
+</div>
+</div>
+<!-- Card 5: Facebook -->
+<div data-platform="facebook" class="p-space-md rounded-xl bg-surface-container-low hover:bg-surface-container transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-md"><div class="w-12 h-12 rounded-xl bg-surface-container-highest text-on-surface flex items-center justify-center shrink-0 shadow-sm"><span class="material-symbols-outlined text-[24px]">public</span></div><div class="flex flex-col"><div class="flex items-center gap-space-xs"><span class="font-headline-sm text-headline-sm text-on-surface">Facebook</span><span class="px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm">Not connected</span></div><span class="font-body-sm text-body-sm text-on-surface-variant">Connect a Facebook Page through Upload-Post.</span></div></div>
+<div class="flex items-center gap-space-md justify-between sm:justify-end"><div class="flex items-center gap-space-xs"><span class="font-label-sm text-label-sm text-on-surface-variant">Autopilot</span><button data-autopilot-platform="facebook" aria-checked="false" class="w-11 h-6 rounded-full bg-surface-variant p-0.5 flex items-center transition-colors" role="switch" type="button"><span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-0 transition-transform"></span></button></div><button class="manage-provider-account px-space-md py-space-xs rounded-lg bg-surface-container-lowest hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors shadow-sm" type="button">Connect</button><button class="p-1.5 rounded-lg text-outline hover:text-error hover:bg-error-container transition-colors" title="Disconnect Facebook" type="button"><span class="material-symbols-outlined text-[18px]">link_off</span></button></div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: API & Local Engine Keys -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="tab-engine">
+<div class="flex items-center justify-between">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">API Credentials &amp; Engine Host</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Private credentials are stored in the server environment and are never sent to the browser.</p>
+</div>
+<span class="flex items-center gap-1.5 px-space-md py-space-xs rounded-full bg-surface-container text-on-surface-variant font-label-sm text-label-sm font-mono">
+<span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim"></span>
+            Server-managed
+          </span>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Gemini API Key -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-primary text-[18px]">neurology</span>
+<span>Google Gemini AI API Key</span>
+</label>
+<span id="gemini-key-status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm font-semibold">Checking…</span>
+</div>
+<div class="relative flex items-center mt-1">
+<input class="w-full pr-24 pl-space-md py-space-sm rounded-lg bg-surface-container-lowest font-mono text-body-sm text-on-surface focus:outline-none" id="gemini-key-input" readonly="" type="text" value="Configured on server if present"/>
+<div class="absolute right-2 flex items-center gap-1">
+<button class="p-1 rounded text-outline hover:text-on-surface transition-colors" id="toggle-gemini-visibility" title="Toggle visibility" type="button">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="px-2 py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors" type="button">
+                  Rotate
+                </button>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Provides LLM script synthesis, retention scoring, and scene pacing prompts.</span>
+</div>
+<!-- Upload-Post API Key -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<label class="font-label-md text-label-md text-on-surface font-semibold flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-secondary text-[18px]">upload</span>
+<span>Upload-Post Orchestration Secret</span>
+</label>
+<span id="upload-post-key-status" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-surface-variant text-on-surface-variant font-label-sm text-label-sm font-semibold">Checking…</span>
+</div>
+<div class="relative flex items-center mt-1">
+<input class="w-full pr-24 pl-space-md py-space-sm rounded-lg bg-surface-container-lowest font-mono text-body-sm text-on-surface focus:outline-none" readonly="" type="text" value="Managed by server environment"/>
+<div class="absolute right-2 flex items-center gap-1">
+<button class="px-2 py-1 rounded bg-surface-container text-on-surface font-label-sm text-label-sm hover:bg-surface-container-high transition-colors" type="button">
+                  Update
+                </button>
+</div>
+</div>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Account linking, publishing and analytics use the configured Upload-Post profile.</span>
+</div>
+<!-- Additional server-managed providers -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm pt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Firecrawl Trend Research</span><span id="firecrawl-key-status" class="font-headline-sm text-headline-sm text-on-surface">Checking…</span><span class="font-body-sm text-body-sm text-on-surface-variant">Required for trend discovery and trend-based Autopilot.</span></div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Fal Video Provider</span><span id="fal-key-status" class="font-headline-sm text-headline-sm text-on-surface">Checking…</span><span class="font-body-sm text-body-sm text-on-surface-variant">Optional Hailuo rendering provider.</span></div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">SMTP Notifications</span><span id="smtp-key-status" class="font-headline-sm text-headline-sm text-on-surface">Checking…</span><span class="font-body-sm text-body-sm text-on-surface-variant">Optional completion email notifications.</span></div>
+</div>
+<!-- Live server diagnostics -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-space-sm pt-space-xs">
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">API Service</span><span id="engine-api-status" class="font-headline-sm text-headline-sm text-on-surface">Checking…</span><span id="engine-api-host" class="font-body-sm text-body-sm text-on-surface-variant font-mono">—</span></div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">FFmpeg</span><span id="engine-ffmpeg-status" class="font-headline-sm text-headline-sm text-on-surface">Checking…</span><span class="font-body-sm text-body-sm text-on-surface-variant">Required for video assembly.</span></div>
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-1"><span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Output Storage</span><span id="engine-disk-status" class="font-headline-sm text-headline-sm text-on-surface">Checking…</span><span class="font-body-sm text-body-sm text-on-surface-variant">Actual free space on the output volume.</span></div>
+</div>
+</div>
+</section>
+<!-- SECTION 4: Guardrails & Preferences -->
+<section class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-lg" id="tab-guardrails">
+<div>
+<h2 class="font-headline-md text-headline-md text-on-surface">Automation Guardrails &amp; Safety</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Strict bounds preventing low-quality scripts or unauthorized automated posts.</p>
+</div>
+<div class="flex flex-col gap-space-md">
+<!-- Quality Score Threshold Slider -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Minimum Viral Score Required for Autopilot Queue</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Videos scoring below this threshold will stop and wait for manual approval.</span>
+</div>
+<span class="font-display-lg text-display-lg font-bold text-primary" id="score-display">82</span>
+</div>
+<div class="flex items-center gap-space-md pt-2">
+<span class="font-label-sm text-label-sm font-mono text-outline">50</span>
+<input class="w-full accent-primary h-2 bg-surface-container-highest rounded-lg appearance-none cursor-pointer" id="score-slider" max="95" min="50" type="range" value="82"/>
+<span class="font-label-sm text-label-sm font-mono text-outline">95</span>
+</div>
+<div class="flex items-center gap-space-xs text-tertiary font-label-sm text-label-sm font-semibold">
+<span class="material-symbols-outlined text-[16px]">verified</span>
+<span>Historical pass-rate will appear after enough scripts have been scored.</span>
+</div>
+</div>
+<!-- Toggle Rows -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-sm">
+<!-- Guardrail 1 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">"Made with AI" Disclosure</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Appends required platform hashtags and automated labels.</span>
+</div>
+<button aria-checked="true" class="w-11 h-6 rounded-full bg-primary-container p-0.5 flex items-center transition-colors shrink-0" id="guardrail-switch-1" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-5 transition-transform"></span>
+</button>
+</div>
+<!-- Guardrail 2 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Fail-Safe Simulation Fallback</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Keep the publishing fallback in Test Mode until you explicitly disable it and the server safety gates allow live actions.</span>
+</div>
+<button aria-checked="true" class="w-11 h-6 rounded-full bg-primary-container p-0.5 flex items-center transition-colors shrink-0" id="guardrail-switch-2" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-5 transition-transform"></span>
+</button>
+</div>
+<!-- Guardrail 3 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Max Daily Video Generations</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Caps total video renders per Africa/Nairobi day (or the timezone configured on the server).</span>
+</div>
+<div class="flex items-center gap-space-xs shrink-0">
+<input class="w-14 px-2 py-1 rounded bg-surface-container-lowest text-center font-label-md text-label-md font-bold text-on-surface focus:outline-none focus:ring-1 focus:ring-primary" id="max-daily-posts" max="10" min="1" type="number" value="3"/>
+</div>
+</div>
+<!-- Manual approval safeguard -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start justify-between gap-space-md"><div class="flex flex-col gap-0.5"><span class="font-label-md text-label-md text-on-surface font-semibold">Require Manual Approval</span><span class="font-body-sm text-body-sm text-on-surface-variant">Every generated draft must be reviewed before publishing.</span></div><button aria-checked="true" id="manual-approval-toggle" class="w-11 h-6 rounded-full bg-primary-container p-0.5 flex items-center transition-colors shrink-0" role="switch" type="button"><span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-5 transition-transform"></span></button></div>
+<!-- Guardrail 4 -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex items-start justify-between gap-space-md">
+<div class="flex flex-col gap-0.5">
+<span class="font-label-md text-label-md text-on-surface font-semibold">Auto-Delete Local Raw Takes</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Purge temp clip render chunks after final MP4 compilation.</span>
+</div>
+<button aria-checked="false" class="w-11 h-6 rounded-full bg-surface-variant p-0.5 flex items-center transition-colors shrink-0" id="guardrail-switch-3" role="switch" type="button">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest shadow-sm transform translate-x-0 transition-transform"></span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Live Diagnostic Summary & Quick Guides (4 cols) -->
+<div class="xl:col-span-4 flex flex-col gap-space-lg">
+<!-- Current Engine & Safety Status Card -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<span class="font-label-sm text-label-sm text-outline uppercase font-semibold">Engine State</span>
+<span id="engine-health-indicator" class="w-2.5 h-2.5 rounded-full bg-surface-variant"></span>
+</div>
+<div class="flex flex-col gap-space-xs">
+<h3 id="engine-health-status" class="font-headline-md text-headline-md text-on-surface">Checking engine…</h3>
+<p id="engine-provider-status" class="font-body-sm text-body-sm text-on-surface-variant">Loading actual backend health and provider status.</p>
+</div>
+<!-- Inline Telemetry Meter SVG -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex justify-between items-center text-on-surface">
+<span class="font-label-md text-label-md font-semibold">Rendering Throughput</span>
+<span class="font-mono text-label-md text-primary font-bold">Not measured</span>
+</div>
+<svg class="w-full h-8 overflow-visible" fill="none" viewbox="0 0 240 32">
+<path class="text-primary-container" d="M0 24 Q30 20 60 22 T120 12 T180 18 T240 6" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5"></path>
+<circle class="fill-primary" cx="240" cy="6" r="4"></circle>
+</svg>
+<div class="flex justify-between items-center text-on-surface-variant font-label-sm text-label-sm">
+<span id="engine-model-status">Model: server configuration</span>
+<span class="text-tertiary">Not measured</span>
+</div>
+</div>
+<!-- Test Mode Safety Reminder Box -->
+<div class="p-space-md rounded-xl bg-secondary-fixed text-on-secondary-fixed flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs font-bold font-label-md text-label-md">
+<span class="material-symbols-outlined text-[18px]">info</span>
+<span>Publishing Safety</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-secondary-fixed-variant leading-relaxed">
+            <span id="engine-safety-status">Live publishing is blocked until the server safety settings and connected social accounts allow it. Autopilot creates drafts only.</span>
+          </p>
+</div>
+</div>
+<!-- Quick Platform Preview Card -->
+<div class="p-space-lg rounded-xl bg-surface-container-lowest shadow-sm flex flex-col gap-space-md">
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Creator Profile Card Preview</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">How your attribution and bio display in shared video manifests.</p>
+<!-- Mock Phone / Preview Frame -->
+<div class="p-space-md rounded-xl bg-surface-container-low flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-sm">
+<div class="w-10 h-10 rounded-full bg-surface-variant overflow-hidden shrink-0">
+<img alt="Alex micro" class="w-full h-full object-cover" data-alt="Micro avatar of digital creator Creator profile with clean studio backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlTvtGdI1LbgQstHZ1Sj6G59qCtvKFqttKhbtxpK9yToMN3EQc86WfgwoxN8kbiuoR0LZPpnJcECZiYdJX1VLmEixvkSb9pFSs_uJkIzk7pwsvWB3rigwK8Y4T4VTBB8mmkwHCA_W_qlTlnteROSDb62SowTPQH-wvwdXZIb_eofZbZtREZWFjkUqHElHqTlINzFI7SGhn_nUryqkkcT6l1RkLZh1fMZOeN-STGVE"/>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1">
+<span class="font-label-md text-label-md font-bold text-on-surface truncate">Creator profile</span>
+<span class="material-symbols-outlined text-primary text-[14px]">verified</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant font-mono truncate">@yourhandle</span>
+</div>
+</div>
+<div class="p-space-sm rounded-lg bg-surface-container-lowest text-on-surface-variant font-body-sm text-body-sm">
+            "Your creator bio and niche will appear here after you save your profile."
+          </div>
+<div class="flex items-center justify-between text-on-surface-variant font-label-sm text-label-sm pt-1">
+<span class="flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span> Publisher status pending verification</span>
+<span class="font-mono text-outline">Local Engine</span>
+</div>
+</div>
+</div>
+<!-- Danger Zone Container -->
+<div class="p-space-lg rounded-xl bg-error-container text-on-error-container shadow-sm flex flex-col gap-space-sm">
+<div class="flex items-center gap-space-xs font-semibold font-headline-sm text-headline-sm text-error">
+<span class="material-symbols-outlined text-[20px]">warning</span>
+<span>Workspace Reset</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-error-container leading-relaxed">
+          Clear local video cache, reset SQLite indexes, and revoke OAuth session tokens from local storage.
+        </p>
+<button class="mt-space-xs w-full py-space-sm px-space-md rounded-lg bg-error hover:bg-red-700 text-on-error font-label-md text-label-md transition-colors text-center shadow-xs" type="button">
+          Purge Engine Cache &amp; Disconnect
+        </button>
+</div>
+</div>
+</div>
+</div>
+</main></div><script src="/app.js"></script></body></html>

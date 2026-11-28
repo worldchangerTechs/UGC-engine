@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UGC Studio</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef5f2;--surf:#fbfdfc;--ink:#12302f;--mute:#5b7774;--line:#d3e3de;--acc:#1b8a76;--amber:#9a5b00;--glow:rgba(27,138,118,.28);--bad:#b3402f;
+--disp:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"DM Sans","Segoe UI",system-ui,sans-serif;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a1d;--surf:#14262a;--ink:#e4efeb;--mute:#8fb0aa;--line:#24403f;--acc:#7fd6c2;--amber:#f0b968;--glow:rgba(127,214,194,.25);--bad:#ff8f7d;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1a1d;--surf:#14262a;--ink:#e4efeb;--mute:#8fb0aa;--line:#24403f;--acc:#7fd6c2;--amber:#f0b968;--glow:rgba(127,214,194,.25);--bad:#ff8f7d;color-scheme:dark}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--body);min-height:100vh}
+.wrap{max-width:720px;margin:0 auto;padding:20px clamp(16px,4vw,32px) 80px}
+h1{font:700 clamp(1.7rem,5vw,2.5rem)/1.1 var(--disp);letter-spacing:-.02em;margin:0}
+button,textarea,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+header{display:flex;justify-content:space-between;align-items:center}.brand{font:700 1.1rem var(--disp)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.85rem;color:var(--mute);background:transparent}
+.pill.warn{color:var(--amber);border-color:var(--amber)}
+.hero{display:grid;justify-items:center;text-align:center;gap:22px;padding:36px 0 24px}
+.orbwrap{position:relative;width:min(40vw,160px);aspect-ratio:1}
+.orb{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle at 34% 28%,color-mix(in srgb,var(--acc) 55%,#fff),var(--acc) 45%,color-mix(in srgb,var(--acc) 30%,var(--bg)));box-shadow:0 0 80px 12px var(--glow);animation:breathe var(--bt,7s) ease-in-out infinite}
+.orb::before,.orb::after{content:"";position:absolute;inset:-16%;border-radius:50%;border:1px solid var(--acc);opacity:.3;animation:ripple var(--bt,7s) ease-in-out infinite}
+.orb::after{inset:-34%;opacity:.15;animation-delay:-.5s}.orbwrap[data-run="1"]{--bt:2.6s}
+@keyframes breathe{0%,100%{transform:scale(.93)}50%{transform:scale(1.07)}}
+@keyframes ripple{0%,100%{transform:scale(.94);opacity:.08}50%{transform:scale(1.06);opacity:.38}}
+textarea{width:100%;min-height:120px;resize:vertical;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.row{display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap}
+label.sw{display:flex;gap:8px;align-items:center;color:var(--mute)}
+.btn{border:1px solid var(--acc);background:var(--acc);color:var(--bg);border-radius:999px;padding:10px 24px;font-weight:500;text-decoration:none;display:inline-block}
+.btn:disabled{opacity:.5;cursor:default}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.stages{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;list-style:none;margin:0;padding:0;color:var(--mute);font-size:.92rem}
+.stages li{border-bottom:2px solid transparent;transition:color .3s,border-color .3s}.stages li.on{color:var(--ink);border-color:var(--acc)}.stages li.done{color:var(--acc)}
+#say{margin:0;color:var(--mute);min-height:1.6em}.err{color:var(--bad)}
+.res{margin-top:36px;display:grid;gap:14px;justify-items:center;animation:in .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+video{width:min(100%,320px);aspect-ratio:9/16;border-radius:22px;background:#000}
+details{width:100%;color:var(--mute);font-size:.92rem}summary{cursor:pointer}details p{margin:8px 0}
+[hidden]{display:none!important}
+.seg{display:flex;gap:8px}.seg .btn{padding:6px 18px}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px;width:100%}
+.pgrid figure{margin:0;font-size:.85rem;color:var(--mute)}
+.pgrid img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;background:var(--surf);display:block;margin-bottom:6px}
+.pgrid small{color:var(--acc)}
+.vp{width:100%;background:var(--surf);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-size:.92rem;color:var(--mute)}
+.vp p{margin:6px 0 10px;white-space:pre-wrap}
+.token{display:none;gap:8px}
+select{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+.plats{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;color:var(--mute)}
+.plats label{display:flex;gap:6px;align-items:center}
+.alt{color:var(--mute);font-size:.92rem}.alt input{max-width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><span class="brand">UGC Studio</span><span><span class="pill warn" id="dry" hidden>Dry run: nothing will post</span> <button class="pill" id="theme" type="button" aria-label="Switch light or dark theme">Theme</button></span></header>
+<section class="hero">
+  <div class="orbwrap" id="orb" aria-hidden="true"><div class="orb"></div></div>
+  <h1 id="h">What’s your video idea?</h1>
+  <div class="seg" id="mode" role="group" aria-label="What to create"><button class="btn" data-m="video" type="button">Video</button><button class="btn ghost" data-m="photos" type="button">Photo set</button></div>
+  <textarea id="idea" aria-label="Your idea" placeholder="Write a rough idea or paste a prompt. We’ll turn it into a viral-checked video."></textarea>
+  <div class="plats vidonly" id="plats" role="group" aria-label="Post to"></div>
+  <div class="row photoonly" hidden>
+    <select id="shots" aria-label="Number of photos"><option value="4">4 photos</option><option value="6" selected>6 photos</option><option value="8">8 photos</option></select>
+    <label class="sw"><input type="checkbox" id="refine" checked> Run the viral check first</label>
+  </div>
+  <p class="alt photoonly" id="sleft" hidden></p>
+  <div class="row vidonly">
+    <select id="prov" aria-label="Video generator"></select>
+    <label class="sw"><input type="checkbox" id="auto"> Auto-post when it passes the check</label>
+  </div>
+  <button class="btn" id="run" type="button">Create video</button>
+  <p class="alt vidonly" id="left"></p>
+  <p class="alt vidonly">Already made a video (for example in Google Flow or Hailuo)? <input type="file" id="file" accept="video/mp4,video/quicktime" aria-label="Upload a video"> <button class="btn ghost" id="up" type="button">Caption and post it</button></p>
+  <div class="row token" id="tokrow"><input id="tok" type="password" placeholder="Access token" aria-label="Access token"><button class="btn ghost" id="savetok" type="button">Save</button></div>
+  <ol class="stages" id="stages"></ol>
+  <p id="say" role="status" aria-live="polite"></p>
+</section>
+<div id="out"></div>
+</div>
+<script>
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ST=["Idea","Viral check","Video","Ready","Posted"];
+const NAMES={tiktok:"TikTok",youtube:"YouTube",facebook:"Facebook",instagram:"Instagram",threads:"Threads"};
+const DEFAULT=["tiktok","youtube","facebook","instagram"];
+const picked=()=>[...document.querySelectorAll("#plats input:checked")].map(i=>i.value);
+const IDX={queued:1,checking:1,rendering:2,ready:4,posting:4,posted:5,failed:-1};
+let token="",job=null,timer=null;
+try{token=localStorage.getItem("tok")||""}catch{}
+async function api(path,opt={}){
+  const r=await fetch(path,{...opt,headers:{"Content-Type":"application/json","X-Token":token,...(opt.headers||{})}});
+  if(r.status===401){$("tokrow").style.display="flex";throw new Error("Enter your access token.")}
+  if(!r.ok)throw new Error((await r.text()).slice(0,200));
+  return r.json();
+}
+function stages(i){$("stages").innerHTML=ST.map((s,k)=>`<li class="${k<i?"done":k===i?"on":""}">${s}</li>`).join("")}
+function busy(b){$("run").disabled=b;$("orb").dataset.run=b?"1":"0"}
+function showPhotos(j){
+  const done=j.status==="done",last=(j.log||[]).slice(-1)[0];
+  stages(j.status==="failed"?-1:({queued:1,planning:1,rendering:2,done:4}[j.status]??1));
+  $("say").innerHTML=j.status==="failed"?`<span class="err">${esc(j.error||"Something went wrong.")}</span>`:esc(done?"Your photo set is ready.":(last||"Starting…"));
+  const imgs=j.images||[],sig=j.status+imgs.length;
+  if(sig===showPhotos.sig)return;showPhotos.sig=sig;
+  const T=encodeURIComponent(token);
+  const tag=n=>[(j.ingredients||[]).includes(n)?"Ingredient":"",n===j.first_frame?"First frame":"",n===j.last_frame?"Last frame":""].filter(Boolean).join(" · ");
+  let html=imgs.length?`<div class="pgrid">${imgs.map(i=>{const u=`/api/photosets/${j.id}/image/${i.n}?t=${T}`;return `<figure><img src="${u}" alt="${esc(i.angle)}"><figcaption>${esc(i.angle)}<br><small>${esc(tag(i.n))}</small><br><a href="${u}&download=true" download>Download</a></figcaption></figure>`}).join("")}</div>`:"";
+  if(done)html+=`<div class="row"><a class="btn" href="/api/photosets/${j.id}/zip?t=${T}" download>Download all (.zip)</a></div>
+    <div class="vp"><b>Video prompt</b><p>${esc(j.video_prompt)}</p><button class="btn ghost" id="cpv" type="button">Copy prompt</button></div>
+    <details open><summary>How to use these in Flow</summary><p><b>Ingredients to Video:</b> add photos ${(j.ingredients||[]).join(", ")} (up to three) and paste the prompt.</p><p><b>Frames to Video:</b> first frame is photo ${j.first_frame}, last frame is photo ${j.last_frame}. Bridging two frames can be hit or miss.</p></details>`;
+  $("out").innerHTML=html?`<section class="res">${html}</section>`:"";
+  const c=$("cpv");if(c)c.onclick=async()=>{try{await navigator.clipboard.writeText(j.video_prompt);c.textContent="Copied"}catch{c.textContent="Copy isn’t available here"}};
+}
+function show(j){
+  if(j.kind==="photos")return showPhotos(j);
+  const i=IDX[j.status]??0;
+  stages(j.status==="failed"?-1:i);
+  const msg={queued:"Starting…",checking:"Writing and checking your prompt…",rendering:"Rendering your video. This takes a few minutes.",ready:"Your video is ready.",posting:"Posting…",posted:j.post&&j.post.dry_run?"Dry run complete. Nothing was posted.":"Posted."}[j.status];
+  $("say").innerHTML=j.status==="failed"?`<span class="err">${esc(j.error||"Something went wrong.")}</span>`:esc((j.log||[]).slice(-1)[0]&&["checking","rendering"].includes(j.status)?j.log.slice(-1)[0]:msg);
+  let html="";
+  if(j.history){html+=`<p>Viral check: ${j.history.join(" → ")} ${j.passed?"(passed)":`(best ${j.score}, under the ${CFG.target} target)`}</p>`}
+  if(j.has_video){const u=`/api/jobs/${j.id}/video?t=${encodeURIComponent(token)}`;
+    html+=`<video src="${u}" controls playsinline></video><div class="row"><a class="btn" href="${u}&download=true" download>Download video</a>${j.status==="posted"?"":`<button class="btn ghost" id="postnow" type="button">Post now</button>`}</div>`}
+  if(j.plan)html+=`<details><summary>See the final prompt</summary><p><b>Hook:</b> ${esc(j.plan.hook)}</p>${(j.plan.scenes||[]).map((s,n)=>`<p><b>Scene ${n+1}:</b> ${esc(s.veo_prompt)}</p>`).join("")}</details>`;
+  $("out").innerHTML=html?`<section class="res">${html}</section>`:"";
+  const pn=$("postnow");if(pn)pn.onclick=async()=>{pn.disabled=true;try{await api(`/api/jobs/${j.id}/post`,{method:"POST"});poll()}catch(e){$("say").innerHTML=`<span class="err">${esc(e.message)}</span>`;pn.disabled=false}};
+}
+async function poll(){
+  try{const j=await api("/api/jobs/"+job);show(j);
+    if(["ready","posted","done","failed"].includes(j.status)){clearInterval(timer);busy(false);$("h").textContent=j.status==="failed"?(mode==="photos"?"What should we photograph?":"What’s your video idea?"):(mode==="photos"?"Your photo set is done":"Your video is done")}
+  }catch(e){clearInterval(timer);busy(false);$("say").innerHTML=`<span class="err">${esc(e.message)}</span>`}
+}
+function start(r){job=r.id;stages(1);clearInterval(timer);timer=setInterval(poll,4000);poll();init()}
+$("up").onclick=async()=>{
+  const f=$("file").files[0];if(!f){$("say").textContent="Choose a video file first.";return}
+  if(!picked().length){$("say").textContent="Pick at least one platform.";return}
+  busy(true);$("out").innerHTML="";
+  const fd=new FormData();fd.append("file",f);fd.append("idea",$("idea").value);fd.append("auto_post",$("auto").checked);fd.append("platforms",picked().join(","));
+  try{const r=await fetch("/api/jobs/upload",{method:"POST",headers:{"X-Token":token},body:fd});
+    if(r.status===401){$("tokrow").style.display="flex";throw new Error("Enter your access token.")}
+    if(!r.ok)throw new Error((await r.text()).slice(0,200));start(await r.json())
+  }catch(e){busy(false);$("say").innerHTML=`<span class="err">${esc(e.message)}</span>`}
+};
+async function runPhotos(){
+  const idea=$("idea").value.trim();if(!idea){$("say").textContent="Write an idea first.";return}
+  busy(true);$("out").innerHTML="";showPhotos.sig="";$("h").textContent="Working on it";
+  try{start(await api("/api/photosets",{method:"POST",body:JSON.stringify({idea,shots:+$("shots").value,refine:$("refine").checked})}))}
+  catch(e){busy(false);$("h").textContent="What should we photograph?";$("say").innerHTML=`<span class="err">${esc(e.message)}</span>`}
+}
+let mode="video";
+function setMode(m){mode=m;
+  document.querySelectorAll(".vidonly").forEach(e=>e.hidden=m!=="video");
+  document.querySelectorAll(".photoonly").forEach(e=>e.hidden=m!=="photos");
+  document.querySelectorAll("#mode button").forEach(b=>b.className="btn"+(b.dataset.m===m?"":" ghost"));
+  $("run").textContent=m==="video"?"Create video":"Create photo set";
+  $("h").textContent=m==="video"?"What’s your video idea?":"What should we photograph?";
+  $("idea").placeholder=m==="video"?"Write a rough idea or paste a prompt. We’ll turn it into a viral-checked video.":"Describe the subject and scene. We’ll shoot it from several camera angles to use as references in Veo or Flow.";
+  $("out").innerHTML="";$("say").textContent="";stages(0)}
+$("mode").onclick=e=>{const b=e.target.closest("button");if(b&&!$("run").disabled)setMode(b.dataset.m)};
+$("run").onclick=async()=>{if(mode==="photos")return runPhotos();
+  const idea=$("idea").value.trim();if(!idea){$("say").textContent="Write an idea first.";return}
+  busy(true);$("out").innerHTML="";$("h").textContent="Working on it";
+  if(!picked().length){busy(false);$("h").textContent="What’s your video idea?";$("say").textContent="Pick at least one platform.";return}
+  try{start(await api("/api/jobs",{method:"POST",body:JSON.stringify({idea,auto_post:$("auto").checked,provider:$("prov").value,platforms:picked()})}))
+  }catch(e){busy(false);$("h").textContent="What’s your video idea?";$("say").innerHTML=`<span class="err">${esc(e.message)}</span>`}
+};
+$("savetok").onclick=()=>{token=$("tok").value.trim();try{localStorage.setItem("tok",token)}catch{}$("tokrow").style.display="none";init()};
+$("theme").onclick=()=>{const r=document.documentElement,d=matchMedia("(prefers-color-scheme:dark)").matches;r.dataset.theme=(r.dataset.theme||(d?"dark":"light"))==="dark"?"light":"dark"};
+let CFG={target:90};
+async function init(){try{CFG=await api("/api/config");$("dry").hidden=!CFG.dry_run;
+  if(!$("plats").children.length)$("plats").innerHTML=CFG.platforms.map(p=>`<label><input type="checkbox" value="${p}" ${DEFAULT.includes(p)?"checked":""}> ${NAMES[p]||p}</label>`).join("");
+  const pv=CFG.providers.length?CFG.providers:["veo"];$("prov").innerHTML=pv.map(p=>`<option value="${p}">${p==="veo"?"Google Veo":"Hailuo"}</option>`).join("");
+  $("left").textContent=`${CFG.left_today} of ${CFG.per_day} generated videos left today.`;$("sleft").textContent=`${CFG.sets_left} photo sets left today.`}catch{}}
+setMode("video");init();
+</script>
+</body>
+</html>

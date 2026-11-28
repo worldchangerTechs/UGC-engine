@@ -1,0 +1,8 @@
+google-adk>=1.0.0
+google-genai
+fal-client
+fastapi
+uvicorn[standard]
+python-multipart
+python-dotenv
+requests

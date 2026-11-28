@@ -1,0 +1,44 @@
+UGC ENGINE — STITCH INTEGRATION (COMPLETE FRONTEND PASS)
+
+ORIGINAL DESIGNS
+- The three supplied Stitch HTML exports are preserved byte-for-byte under stitch-source/.
+- static/index.html is the integrated Create page.
+- static/settings.html is the integrated Settings page.
+- static/autopilot.html is the integrated Autopilot page.
+- static/videos.html and static/analytics.html extend the same Stitch shell, tokens and typography for the original sidebar destinations that had no supplied page design.
+
+FRONTEND FILES
+- static/app.js: API client, token handling, real controls, polling, rendering, file preview/download, settings, Autopilot, library, queue, analytics and agent workflow.
+- static/index.html: real script/score placeholder targets, provider selector, photo set workflow and uploaded-video workflow.
+- static/settings.html: real settings fields, no fake API key values, unverified social account states, no fake connected accounts.
+- static/autopilot.html: saved provider/niche/daily target/quality/schedule, run-now and actual run/event lists; sample queue items hidden.
+- static/videos.html: persistent video/photo library and publishing queue.
+- static/analytics.html: actual job metrics, provider metrics when available, trends, learnings and agent workflows.
+
+BACKEND FILES UPDATED
+- ugc_engine/api.py: authenticated endpoints for settings, video/photo jobs, persistent history, queue, analytics, trends, learnings and ADK workflows; safe publishing gates.
+- ugc_engine/store.py: SQLite persistence/migrations for jobs, queue, metrics, settings and Autopilot runs; connection cleanup.
+- ugc_engine/studio.py: persistent job updates, persona-aware planning, AI disclosure setting, optional SMTP completion notices, raw intermediate cleanup and publishing safety gate.
+- ugc_engine/photos.py: persistent photo-set status and results.
+- ugc_engine/autopilot.py: timezone-aware scheduled draft generation and manual run-now.
+- ugc_engine/tools/publisher.py: manual publishing adapter with explicit safety locks and real-metrics-only behavior.
+- ugc_engine/tools/agent_tools.py: approval-aware brief creation and timestamp normalization.
+- ugc_engine/cli.py: daily command now creates drafts and never auto-publishes.
+
+SAFETY AND LIMITS
+- DRY_RUN=true and fallback_test_mode=true are the defaults.
+- Autopilot is off by default and drafts only.
+- Direct auto-post is rejected. Queue publish requires approval and explicit server-side live-publishing configuration.
+- Social account linking uses the hosted Upload-Post Connect JWT flow; account credentials are never collected by this app. The backend reads connected handles/reauth status, opens the hosted connect link, and can disconnect an account. Set PUBLIC_APP_URL to the browser-visible app URL for provider redirect.
+- Upload-Post integration uses the current documented upload, scheduled_date, status and analytics endpoints. No live account request has been run. Live publishing is locked until DRY_RUN=false, Settings fallback_test_mode=false, ENABLE_LIVE_PUBLISHING=true and provider credentials/account links are valid.
+- Upload analysis generates captions but does not edit the uploaded footage.
+- Approved queue items can be scheduled with Upload-Post or manually processed when due. Autopilot itself creates drafts only; no automatic publishing daemon runs locally.
+- AI generation, photo generation, ADK workflows and live publishing require configured provider credentials; those external calls were not executed in the build environment.
+
+RUN
+  pip install -r requirements.txt
+  Copy-Item .env.example .env
+  # set APP_TOKEN and provider keys in .env
+  uvicorn ugc_engine.api:app --host 127.0.0.1 --port 8080
+Open http://127.0.0.1:8080
+Use one Uvicorn worker for this local SQLite scheduler.

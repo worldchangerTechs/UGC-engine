@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><meta content="web_dashboard" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"tertiary-fixed":"#6ffbbe","surface-container-lowest":"#ffffff","surface-tint":"#4d44e3","secondary-fixed":"#ffddb8","on-tertiary":"#ffffff","inverse-on-surface":"#eff1f3","surface-variant":"#e0e3e5","on-error":"#ffffff","on-primary-fixed":"#0f0069","surface-dim":"#d8dadc","outline":"#777587","inverse-primary":"#c3c0ff","outline-variant":"#c7c4d8","error":"#ba1a1a","inverse-surface":"#2d3133","surface-container-low":"#f2f4f6","on-surface":"#191c1e","tertiary-container":"#006e4b","tertiary":"#005338","on-tertiary-container":"#67f4b7","on-background":"#191c1e","on-secondary-fixed-variant":"#653e00","error-container":"#ffdad6","primary-container":"#4f46e5","primary":"#3525cd","on-secondary-container":"#684000","secondary-fixed-dim":"#ffb95f","surface":"#f7f9fb","on-primary-container":"#dad7ff","surface-bright":"#f7f9fb","on-secondary-fixed":"#2a1700","on-tertiary-fixed-variant":"#005236","primary-fixed":"#e2dfff","on-tertiary-fixed":"#002113","background":"#f7f9fb","on-primary-fixed-variant":"#3323cc","secondary":"#855300","on-secondary":"#ffffff","on-primary":"#ffffff","on-surface-variant":"#464555","surface-container":"#eceef0","surface-container-high":"#e6e8ea","tertiary-fixed-dim":"#4edea3","secondary-container":"#fea619","primary-fixed-dim":"#c3c0ff","surface-container-highest":"#e0e3e5","on-error-container":"#93000a"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-xl":"2rem","space-md":"1rem","gutter":"1rem","space-sm":"0.5rem","space-lg":"1.5rem","space-xs":"0.25rem","margin":"1.5rem"},"fontFamily":{"body-sm":["Inter"],"headline-md":["Inter"],"label-md":["Inter"],"label-sm":["Inter"],"body-md":["Inter"],"display-lg":["Inter"],"body-lg":["Inter"],"headline-lg":["Inter"],"headline-sm":["Inter"],"label-lg":["Inter"]},"fontSize":{"body-sm":["13px",{"lineHeight":"18px","letterSpacing":"0em","fontWeight":"400"}],"headline-md":["20px",{"lineHeight":"28px","letterSpacing":"-0.015em","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.01em","fontWeight":"500"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"400"}],"display-lg":["32px",{"lineHeight":"40px","letterSpacing":"-0.025em","fontWeight":"700"}],"body-lg":["16px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["24px",{"lineHeight":"32px","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["16px",{"lineHeight":"24px","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0em","fontWeight":"500"}]}}}}</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased">
+<!-- Mobile Backdrop -->
+<div class="fixed inset-0 bg-on-surface/40 backdrop-blur-sm z-40 hidden transition-opacity lg:hidden" id="mobile-backdrop"></div>
+<!-- Sidebar -->
+<aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-low z-50 flex flex-col justify-between py-space-lg px-space-md shadow-[0_1px_8px_rgba(0,0,0,0.04)] -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out" id="sidebar"><div><div class="flex items-center justify-between px-space-sm mb-space-xl"><div class="flex items-center gap-space-sm"><img alt="UGC Studio Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByFPiUPVuowCFRXN2YNE0xOg_bEMvEQc4_-TKpqYcO51_V6Dfwx-byy2M4Qoix_LC4DaEVNmmfmhZqQdEW3pT2xn--_OoExyNlDLQdanpIRcgXgqNZCJ2IEl-kwLekczQEgQMdTrXrMkJtfn7Fj0Ou3E4o1q3CALjQ1wfktg0Szu85bXFJDh41lf4ZV8VZQrjHcsPifkCZIYjoBzebg31eCNpxEIufn6EI9ByM3jM"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight">UGC Studio</span></div><button class="p-1 rounded-lg hover:bg-surface-container-high text-on-surface-variant lg:hidden" id="close-sidebar-btn" type="button"><span class="material-symbols-outlined text-[20px]">close</span></button></div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><a aria-current="page" class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg transition-colors bg-primary-container text-on-primary-container font-semibold" data-path="create" href="#"><span class="material-symbols-outlined text-[20px]">add_circle</span>Create</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="videos" href="#"><span class="material-symbols-outlined text-[20px]">video_library</span>Videos</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="autopilot" href="#"><span class="material-symbols-outlined text-[20px]">auto_mode</span>Autopilot</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="what's-working" href="#"><span class="material-symbols-outlined text-[20px]">insights</span>What's working</a><a class="flex items-center gap-space-sm px-space-md py-space-sm rounded-lg font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[20px]">settings</span>Settings</a></nav></div><div class="px-space-sm pt-space-md"><div class="flex items-center gap-space-sm px-space-sm py-space-sm rounded-lg bg-surface-container text-on-surface-variant font-label-md text-label-md"><span class="w-2 h-2 rounded-full bg-tertiary-fixed-dim shrink-0"></span><span class="truncate">Running locally via Docker</span></div></div></aside>
+<div class="lg:pl-64 transition-all duration-300">
+<!-- Responsive Top Navigation Header -->
+<header class="fixed top-0 left-0 lg:left-64 right-0 h-16 bg-surface/85 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-30 px-4 sm:px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><button aria-label="Open menu" class="p-1.5 rounded-lg hover:bg-surface-container-high text-on-surface lg:hidden" id="open-sidebar-btn" type="button"><span class="material-symbols-outlined text-[22px]">menu</span></button><span class="font-label-md text-label-md text-on-surface-variant hidden sm:inline">Local AI Video Workspace</span></div><div class="flex items-center gap-2 sm:gap-space-md">
+<!-- Mode Status Pill -->
+<div class="flex items-center gap-space-xs sm:gap-space-sm px-2.5 sm:px-space-md py-space-xs rounded-full font-label-md text-label-md transition-colors duration-200 bg-secondary-fixed text-on-secondary-fixed" id="mode-status-badge">
+<span class="w-2 h-2 rounded-full shrink-0 transition-colors duration-200 bg-secondary" id="mode-status-dot"></span>
+<span class="text-xs sm:text-label-md" id="mode-status-text">Test Mode — Nothing is posted</span>
+</div>
+<!-- Interactive Switcher -->
+<div aria-label="Toggle Test Mode or Live Mode" class="flex items-center bg-surface-container-high p-0.5 rounded-full font-label-md text-label-md text-on-surface border border-outline-variant/30" role="group">
+<button class="px-3 py-1 rounded-full text-xs sm:text-label-md font-medium transition-all duration-200 bg-surface-container-lowest text-on-surface shadow-sm" id="btn-toggle-test" type="button">Test</button>
+<button class="px-3 py-1 rounded-full text-xs sm:text-label-md font-medium transition-all duration-200 text-on-surface-variant hover:text-on-surface" id="btn-toggle-live" type="button" disabled="" title="Live publishing is controlled by server-side safety settings.">Live</button>
+</div>
+<div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></header>
+<main class="relative pt-16 bg-surface w-full px-4 sm:px-margin"><div class="flex flex-col w-full max-w-7xl mx-auto">
+<div class="grid grid-cols-1 xl:grid-cols-12 gap-space-lg py-space-lg items-start">
+<!-- Left Column: Idea & Script Builder + Script Plan & Captions -->
+<div class="xl:col-span-7 flex flex-col gap-space-lg min-w-0">
+<!-- Responsive Stepper Tabs -->
+<div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm overflow-x-auto">
+<div class="flex items-center gap-space-sm min-w-max">
+<div class="flex items-center gap-space-sm bg-primary-fixed/60 text-on-primary-fixed px-space-sm py-space-xs rounded-lg">
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center font-label-sm text-label-sm shrink-0">1</span>
+<span class="font-label-md text-label-md">1. Idea</span>
+</div>
+<div class="flex items-center gap-space-sm bg-tertiary-fixed/40 text-on-tertiary-fixed px-space-sm py-space-xs rounded-lg">
+<span class="w-5 h-5 rounded-full bg-tertiary text-on-tertiary flex items-center justify-center font-label-sm text-label-sm shrink-0">
+<span class="material-symbols-outlined text-[14px]">check</span>
+</span>
+<span class="font-label-md text-label-md">2. Script &amp; Grade</span>
+</div>
+<div class="flex items-center gap-space-sm bg-primary-container text-on-primary-container px-space-sm py-space-xs rounded-lg">
+<span class="w-5 h-5 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center font-label-sm text-label-sm shrink-0">3</span>
+<span class="font-label-md text-label-md">3. Video Maker</span>
+</div>
+<div class="flex items-center gap-space-sm bg-surface-container-low text-on-surface-variant px-space-sm py-space-xs rounded-lg">
+<span class="w-5 h-5 rounded-full bg-surface-container-high text-on-surface-variant flex items-center justify-center font-label-sm text-label-sm shrink-0">4</span>
+<span class="font-label-md text-label-md">4. Post Everywhere</span>
+</div>
+</div>
+</div>
+<!-- Idea & Script Builder Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between gap-space-md flex-wrap">
+<div class="flex items-center gap-space-sm">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-primary bg-primary-fixed px-space-sm py-space-xs rounded-full">01 / Prompt</span>
+<span class="font-label-md text-label-md text-on-surface-variant">Wellness &amp; Productivity</span>
+</div>
+<button class="flex items-center gap-space-xs px-space-md py-space-xs rounded-lg bg-surface-container-low hover:bg-surface-container-high text-on-surface font-label-md text-label-md transition-colors" id="surprise-btn" type="button">
+<span class="material-symbols-outlined text-[18px] text-primary">auto_awesome</span>
+<span>Surprise me</span>
+</button>
+</div>
+<div class="flex flex-col gap-space-xs">
+<label class="font-label-lg text-label-lg text-on-surface" for="video-idea-input">Video Idea</label>
+<div class="relative">
+<textarea class="w-full bg-surface-container-low focus:bg-surface-container-lowest text-on-surface font-body-lg text-body-lg rounded-lg p-space-md outline-none transition-all resize-none border border-transparent focus:border-outline-variant/60" id="video-idea-input" placeholder="e.g., 3 quick morning stretches for desk workers" rows="2">3 quick morning stretches for desk workers</textarea>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-space-sm pt-space-xs"><label class="font-label-md text-label-md text-on-surface-variant" for="video-provider">Video provider</label><select id="video-provider" class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface"><option value="veo">Veo</option><option value="hailuo">Hailuo</option></select><label class="font-label-md text-label-md text-on-surface-variant" for="generated-presenter">Presenter</label><select id="generated-presenter" class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface"><option value="friendly_creator">Friendly creator</option><option value="expert_demonstrator">Expert demonstrator</option><option value="lifestyle_creator">Lifestyle creator</option><option value="hands_only">Hands only</option></select><label class="font-label-md text-label-md text-on-surface-variant" for="generated-voice">Narrator</label><select id="generated-voice" class="px-space-md py-space-sm rounded-lg bg-surface-container-low text-on-surface"><option value="en-US-JennyNeural">Jenny · US</option><option value="en-US-AriaNeural">Aria · US</option><option value="en-US-GuyNeural">Guy · US</option><option value="en-GB-SoniaNeural">Sonia · UK</option><option value="en-GB-RyanNeural">Ryan · UK</option><option value="sw-KE-RafikiNeural">Rafiki · Swahili KE</option></select><label class="font-label-md text-label-md text-on-surface-variant" for="generated-voice-rate">Speed</label><input id="generated-voice-rate" value="+0%" class="w-20 px-2 py-space-sm rounded-lg bg-surface-container-low text-on-surface" /><label class="font-label-md text-label-md text-on-surface-variant" for="generated-voice-pitch">Pitch</label><input id="generated-voice-pitch" value="+0Hz" class="w-20 px-2 py-space-sm rounded-lg bg-surface-container-low text-on-surface" /><span id="provider-status" class="text-xs text-on-surface-variant">Checking configured providers…</span></div>
+<div class="flex flex-wrap items-center justify-between gap-space-md pt-space-xs">
+<div class="flex items-center gap-space-md text-on-surface-variant font-body-sm text-body-sm">
+<span class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">schedule</span>
+              30s Vertical
+            </span>
+<span class="flex items-center gap-space-xs">
+<span class="material-symbols-outlined text-[16px] text-primary">graphic_eq</span>
+              Natural Studio
+            </span>
+</div>
+<button class="flex items-center gap-space-sm px-space-lg py-space-sm rounded-lg bg-primary hover:bg-primary-container text-on-primary font-label-lg text-label-lg shadow-sm transition-all w-full sm:w-auto justify-center" id="generate-btn" type="button">
+<span class="material-symbols-outlined text-[20px]">movie_edit</span>
+<span>Generate Video</span>
+</button>
+</div>
+</section>
+<!-- AI-Generated Script Plan & Captions Card -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm flex flex-col gap-space-lg">
+<div class="flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">02 / Script Plan</span>
+<h2 id="stitch-script-title" class="font-headline-md text-headline-md text-on-surface">Your generated script will appear here</h2>
+</div>
+<!-- Script Score Badge + Progress Ring -->
+<div class="flex items-center gap-space-md bg-tertiary-fixed/35 text-on-tertiary-fixed px-space-md py-space-sm rounded-xl">
+<div class="relative w-10 h-10 flex items-center justify-center shrink-0">
+<svg class="w-10 h-10 -rotate-90 text-tertiary" viewBox="0 0 36 36">
+<circle cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-opacity="0.2" stroke-width="3.5"></circle>
+<circle id="stitch-score-ring" cx="18" cy="18" fill="none" r="15" stroke="currentColor" stroke-dasharray="94.2" stroke-dashoffset="94.2" stroke-linecap="round" stroke-width="3.5"></circle>
+</svg>
+<span id="stitch-score-number" class="absolute font-label-sm text-label-sm text-on-tertiary-fixed font-bold">—</span>
+</div>
+<div class="flex flex-col">
+<div class="flex items-center gap-space-xs">
+<span id="stitch-score-label" class="font-label-lg text-label-lg font-semibold text-on-tertiary-fixed">Not scored yet</span>
+<span class="material-symbols-outlined text-[16px] text-tertiary" style="font-variation-settings: &quot;FILL&quot; 1;">verified</span>
+</div>
+<span id="stitch-score-verdict" class="font-body-sm text-body-sm text-on-tertiary-fixed-variant">Generate or score an idea to see results</span>
+</div>
+</div>
+</div>
+<!-- Script Beats -->
+<div class="flex flex-col gap-space-sm">
+<div class="bg-surface-container-low rounded-lg p-space-md flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm uppercase bg-primary-fixed text-on-primary-fixed px-space-sm py-space-xs rounded shrink-0 mt-0.5">0:00 Hook</span>
+<p id="stitch-script-hook" class="font-body-md text-body-md text-on-surface">Your opening hook will appear here after script generation.</p>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-md flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm uppercase bg-surface-container-high text-on-surface px-space-sm py-space-xs rounded shrink-0 mt-0.5">0:06 Body</span>
+<p id="stitch-script-body" class="font-body-md text-body-md text-on-surface">Your scene direction and visual beats will appear here.</p>
+</div>
+<div class="bg-surface-container-low rounded-lg p-space-md flex items-start gap-space-md">
+<span class="font-label-sm text-label-sm uppercase bg-secondary-fixed text-on-secondary-fixed px-space-sm py-space-xs rounded-lg shrink-0 mt-0.5">0:24 CTA</span>
+<p id="stitch-script-cta" class="font-body-md text-body-md text-on-surface">Your call to action and caption will appear here.</p>
+</div>
+</div>
+<!-- Auto-Captions -->
+<div class="bg-surface-container rounded-lg p-space-md flex flex-col gap-space-xs">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-on-surface-variant font-medium">Caption &amp; Tags</span>
+<span class="font-label-sm text-label-sm text-primary">Bold Sans Overlay</span>
+</div>
+<p id="stitch-script-caption" class="font-body-sm text-body-sm text-on-surface">Platform captions will appear here after script generation.</p>
+</div>
+</section>
+</div>
+<!-- Right Column: 9:16 Video Preview Player + Post to Connected Accounts -->
+<div class="xl:col-span-5 flex flex-col gap-space-lg min-w-0 w-full">
+<!-- 9:16 Vertical Short-Form Video Preview Player -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm flex flex-col items-center gap-space-md">
+<div class="w-full flex items-center justify-between">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">03 / Preview</span>
+<span class="font-label-md text-label-md text-on-surface-variant">1080 × 1920 · 30 fps</span>
+</div>
+<!-- Vertical 9:16 Frame -->
+<div class="relative w-full max-w-[280px] sm:max-w-[300px] aspect-[9/16] rounded-xl overflow-hidden bg-inverse-surface shadow-md group mx-auto">
+<img class="w-full h-full object-cover" data-alt="A sunlit minimalist home office in the morning, a young creator in casual neutral loungewear sitting at a clean wooden desk performing a gentle overhead shoulder stretch, warm natural window light, shallow depth of field, calm corporate modern aesthetic with subtle indigo and slate tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDn2VWRpFuCGat6TR0MUc1kMJDDK81crXFN9sTyCrD0eOhtWMfcqkuHDWPwU6r_sV-x4JP2-_g5VObScOudYK0z73bin6VtflIkUXM4zOTTQq66_MmQhnTP2IcoedgV7b6joRq-MEpldZajrbRV9c7L_vYPaqpqc_LTVFVGKT9di1ClHqMlKu6e5M9oYW2kPz9I53jcEXlhStauQrqhPYvKgCo7eufgBP7Xcf8mr9I">
+<!-- Subtle Scrim -->
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/80 via-transparent to-on-surface/30"></div>
+<!-- Top Badge: Made with AI -->
+<div class="absolute top-space-md left-space-md right-space-md flex items-center justify-between">
+
+
+</div>
+<!-- Captions Overlay -->
+<div class="absolute bottom-16 left-space-md right-space-md text-center">
+<span id="sample-preview-caption" class="inline-block bg-inverse-surface/85 text-inverse-on-surface px-space-md py-space-xs rounded-lg font-headline-sm text-headline-sm shadow-sm">Sample design preview — generated video appears below.</span>
+</div>
+<!-- Play/Pause & Progress Controls -->
+<div class="absolute bottom-space-md left-space-md right-space-md flex items-center gap-space-sm">
+<button aria-label="Play or pause video preview" class="w-9 h-9 rounded-full bg-surface-container-lowest text-on-surface flex items-center justify-center shadow-md hover:scale-105 transition-transform shrink-0" id="play-toggle-btn" type="button">
+<span class="material-symbols-outlined text-[20px]" id="play-icon" style="font-variation-settings: &quot;FILL&quot; 1;">play_arrow</span>
+</button>
+<div class="flex-1 h-1.5 bg-surface/30 rounded-full overflow-hidden">
+<div class="h-full w-[46%] bg-primary-fixed-dim rounded-full transition-all duration-300" id="video-progress"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Post to Connected Accounts Action Area -->
+<section class="bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm flex flex-col gap-space-md">
+<div class="flex items-center justify-between">
+<div class="flex flex-col gap-space-xs">
+<span class="font-label-sm text-label-sm uppercase tracking-wider text-on-surface-variant">04 / Distribution</span>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Connected Accounts</h3>
+</div>
+<span class="px-space-sm py-space-xs rounded-full font-label-sm text-label-sm transition-all duration-200 bg-secondary-fixed text-on-secondary-fixed" id="dist-mode-badge">Simulated in Test</span>
+</div>
+<div class="flex flex-col gap-space-sm" id="channels-list">
+<!-- TikTok -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg transition-all duration-200 opacity-80" data-channel="tiktok">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-on-surface">music_note</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">TikTok</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Not connected</span>
+</div>
+</div>
+<button aria-label="Toggle TikTok posting" class="channel-toggle w-11 h-6 rounded-full bg-surface-container-high p-0.5 flex items-center transition-colors duration-200 cursor-not-allowed" disabled="" type="button">
+<span class="w-5 h-5 rounded-full bg-outline transition-transform duration-200 translate-x-0"></span>
+</button>
+</div>
+<!-- Instagram Reels -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg transition-all duration-200 opacity-80" data-channel="instagram">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-on-surface">photo_camera</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">Instagram Reels</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Not connected</span>
+</div>
+</div>
+<button aria-label="Toggle Instagram posting" class="channel-toggle w-11 h-6 rounded-full bg-surface-container-high p-0.5 flex items-center transition-colors duration-200 cursor-not-allowed" disabled="" type="button">
+<span class="w-5 h-5 rounded-full bg-outline transition-transform duration-200 translate-x-0"></span>
+</button>
+</div>
+<!-- YouTube Shorts -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg transition-all duration-200 opacity-80" data-channel="youtube">
+<div class="flex items-center gap-space-sm">
+<span class="material-symbols-outlined text-[20px] text-on-surface">smart_display</span>
+<div class="flex flex-col">
+<span class="font-label-lg text-label-lg text-on-surface">YouTube Shorts</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Not connected</span>
+</div>
+</div>
+<button aria-label="Toggle YouTube posting" class="channel-toggle w-11 h-6 rounded-full bg-surface-container-high p-0.5 flex items-center transition-colors duration-200 cursor-not-allowed" disabled="" type="button">
+<span class="w-5 h-5 rounded-full bg-outline transition-transform duration-200 translate-x-0"></span>
+</button>
+</div>
+<!-- Facebook -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg transition-all duration-200 opacity-80" data-channel="facebook">
+<div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface">public</span><div class="flex flex-col"><span class="font-label-lg text-label-lg text-on-surface">Facebook</span><span class="font-body-sm text-body-sm text-on-surface-variant">Not connected</span></div></div>
+<button aria-label="Toggle Facebook posting" class="channel-toggle w-11 h-6 rounded-full bg-surface-container-high p-0.5 flex items-center transition-colors duration-200 cursor-not-allowed" disabled="" type="button"><span class="w-5 h-5 rounded-full bg-outline transition-transform duration-200 translate-x-0"></span></button>
+</div>
+<!-- Threads -->
+<div class="flex items-center justify-between bg-surface-container-low px-space-md py-space-sm rounded-lg transition-all duration-200 opacity-80" data-channel="threads">
+<div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-[20px] text-on-surface">forum</span><div class="flex flex-col"><span class="font-label-lg text-label-lg text-on-surface">Threads</span><span class="font-body-sm text-body-sm text-on-surface-variant">Not connected</span></div></div>
+<button aria-label="Toggle Threads posting" class="channel-toggle w-11 h-6 rounded-full bg-surface-container-high p-0.5 flex items-center transition-colors duration-200 cursor-not-allowed" disabled="" type="button"><span class="w-5 h-5 rounded-full bg-outline transition-transform duration-200 translate-x-0"></span></button>
+</div>
+</div>
+<!-- Main Action CTA -->
+<button class="w-full py-space-sm px-space-md rounded-lg bg-surface-container-high text-on-surface-variant font-label-lg text-label-lg transition-all duration-200 flex items-center justify-center gap-space-xs" id="publish-action-btn" type="button">
+<span class="material-symbols-outlined text-[18px]" id="publish-btn-icon">lock</span>
+<span id="publish-btn-text">Add latest video to publishing queue</span>
+</button>
+</section>
+</div>
+</div>
+</div>
+
+<section class="mt-space-lg grid grid-cols-1 xl:grid-cols-2 gap-space-lg" id="ugc-extra-tools">
+  <div class="bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm flex flex-col gap-space-md">
+    <div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary">photo_library</span><div><h2 class="font-headline-sm text-headline-sm">Reference Photo Set</h2><p class="font-body-sm text-body-sm text-on-surface-variant">Generate consistent camera-angle references for Flow or Veo.</p></div></div>
+    <label class="font-label-md text-label-md" for="photo-idea">Photo set idea</label><textarea id="photo-idea" rows="2" class="w-full bg-surface-container-low text-on-surface rounded-lg p-space-md" placeholder="Describe the subject, setting and visual style"></textarea>
+    <div class="flex items-center gap-space-sm flex-wrap"><label class="font-label-md text-label-md" for="photo-shots">Number of images</label><select id="photo-shots" class="bg-surface-container-low rounded-lg px-space-md py-space-sm"><option>3</option><option>4</option><option selected>6</option><option>8</option></select><label class="flex items-center gap-2 font-body-sm text-body-sm"><input id="photo-refine" type="checkbox" checked class="accent-primary"/> Score and refine idea first</label></div>
+    <button id="create-photoset-btn" type="button" class="px-space-lg py-space-sm rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg">Generate Photo Set</button><div id="photoset-result" class="text-body-sm text-on-surface-variant" aria-live="polite"></div>
+  </div>
+  <div class="bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm flex flex-col gap-space-md">
+    <div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary">upload_file</span><div><h2 class="font-headline-sm text-headline-sm">AI Edit Existing Footage</h2><p class="font-body-sm text-body-sm text-on-surface-variant">Upload raw clips and let the AI director select the strongest moments, cut the footage, and create a vertical UGC edit.</p></div></div>
+    <label class="font-label-md text-label-md" for="upload-video-idea">What should the AI editor create?</label><textarea id="upload-video-idea" rows="3" class="w-full bg-surface-container-low text-on-surface rounded-lg p-space-md" placeholder="Example: Make a fast-paced 25-second skincare UGC ad. Open with the clearest product shot, keep natural audio, focus on application and the final result. Avoid exaggerated claims."></textarea>
+    <input id="upload-video-file" type="file" multiple accept="video/mp4,video/quicktime,video/webm,video/x-m4v" class="block w-full text-body-sm" />
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <label class="text-sm">Presenter profile<select id="upload-presenter" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2"><option value="friendly_creator">Friendly creator</option><option value="expert_demonstrator">Expert demonstrator</option><option value="lifestyle_creator">Lifestyle creator</option><option value="hands_only">Hands-only presenter</option></select></label>
+      <label class="text-sm">Voiceover<select id="upload-voice" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2"><option value="en-US-JennyNeural">Jenny · US English</option><option value="en-US-AriaNeural">Aria · US English</option><option value="en-US-GuyNeural">Guy · US English</option><option value="en-GB-SoniaNeural">Sonia · UK English</option><option value="en-GB-RyanNeural">Ryan · UK English</option><option value="en-AU-NatashaNeural">Natasha · Australian English</option><option value="sw-KE-RafikiNeural">Rafiki · Swahili (Kenya)</option><option value="sw-TZ-RehemaNeural">Rehema · Swahili (Tanzania)</option></select></label>
+      <label class="text-sm">Voice speed<input id="upload-voice-rate" value="+0%" placeholder="+0% or -10%" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2" /></label>
+      <label class="text-sm">Voice pitch<input id="upload-voice-pitch" value="+0Hz" placeholder="+0Hz or -5Hz" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2" /></label>
+      <label class="text-sm">Colour treatment<select id="upload-color" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2"><option value="natural">Natural</option><option value="bright">Bright</option><option value="warm">Warm</option><option value="cinematic">Cinematic</option></select></label>
+      <label class="text-sm">Export format<select id="upload-export" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2"><option value="vertical_1080">TikTok / Reels / Shorts · 1080 × 1920</option><option value="vertical_720">Vertical · 720 × 1280</option><option value="square_1080">Square · 1080 × 1080</option><option value="landscape_1080">YouTube · 1920 × 1080</option></select></label>
+      <label class="text-sm">Clip transitions<select id="upload-transition" class="mt-1 w-full bg-surface-container-low rounded-lg px-3 py-2"><option value="fade">Short fades</option><option value="cut">Clean cuts</option></select></label>
+      <div class="flex flex-col gap-2 justify-center"><label class="flex items-center gap-2 text-sm"><input id="upload-add-voice" type="checkbox" class="accent-primary"/> Generate AI voiceover</label><label class="flex items-center gap-2 text-sm"><input id="upload-burn-subs" type="checkbox" checked class="accent-primary"/> Transcribe and burn subtitles (Whisper required)</label></div>
+    </div>
+    <label class="text-sm">Optional replacement background image (JPG / PNG / WEBP)<input id="upload-background" type="file" accept="image/jpeg,image/png,image/webp" class="mt-1 block w-full text-sm" /></label>
+    <p class="font-body-sm text-on-surface-variant">Upload up to 12 MP4, MOV, WEBM or M4V clips (combined limit 500 MB). AI analyses and sequences the footage, adds colour treatment and exports your chosen format. Optional Whisper transcription requires the speech extras. Background replacement requires the visual extras. Face-aware reframing is optional and can be enabled in server configuration. Voiceover requires Edge TTS and internet access. Original clips are retained unless Settings says otherwise.</p>
+    <button id="upload-video-btn" type="button" class="px-space-lg py-space-sm rounded-lg bg-surface-container-high text-on-surface font-label-lg text-label-lg">AI Edit Footage</button><div id="upload-result" class="text-body-sm text-on-surface-variant" aria-live="polite"></div>
+  </div>
+</section>
+<section class="mt-space-lg bg-surface-container-lowest rounded-xl p-space-md sm:p-space-lg shadow-sm" id="script-preview-panel" hidden>
+  <div class="flex items-center justify-between gap-space-sm flex-wrap"><div><h2 class="font-headline-sm text-headline-sm">Script &amp; Viral Score</h2><p class="font-body-sm text-on-surface-variant">Generated plan and scoring feedback from your AI provider.</p></div><button id="score-idea-btn" class="px-space-md py-space-sm rounded-lg bg-surface-container-high text-on-surface font-label-md text-label-md">Score idea only</button></div>
+  <div id="script-preview-content" class="mt-space-md text-body-sm"></div>
+</section>
+
+</main></div>
+
+<script src="/app.js"></script></body></html>

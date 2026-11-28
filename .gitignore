@@ -1,0 +1,13 @@
+# Secrets
+.env
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+# runtime data
+ugc_engine.db
+ugc_engine.db-*
+videos/
+output/
+# logs
+*.log
